@@ -1,6 +1,6 @@
 # PEARL-Diff
 
-**Unsupervised Edge-aware Physically Guided Diffusion Model for Hyperspectral Image Fusion.** Physically Guided Endmember–Abundance Reconstruction with Local Constraints (PEARL-Diff) is an unsupervised method for hyperspectral image fusion. 
+Official Code Repo for "**Unsupervised Edge-aware Physically Guided Diffusion Model for Hyperspectral Image Fusion**". Physically Guided Endmember–Abundance Reconstruction with Local Constraints (PEARL-Diff) is an unsupervised method for hyperspectral image fusion. 
 
 ## Installation
 
