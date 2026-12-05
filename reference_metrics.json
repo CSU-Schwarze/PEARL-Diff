@@ -1,0 +1,65 @@
+[
+  {
+    "dataset": "Chikusei",
+    "patch": 17,
+    "rank": 6,
+    "steps": 500,
+    "seed": 42,
+    "pdm_updates": 0,
+    "aesr_updates": 1250,
+    "detail_weight": 0.85,
+    "input_sha256": "efd36675c50dc4a997e9f19e0299a5aeed73a4e94786d38ba10bc41478b973eb",
+    "kernel_sha256": "43cb2cb3972d524bb040fd7826217f71e0e3a9b076df985628c66c5c8a0b4b8f",
+    "srf_sha256": "f1504a4da0ea07a3b2469ab3f4c6271dea7b8bd08557e2b59c322bf58cd352d3",
+    "sampling_alphas_sha256": "b4f13d22913fb86462481987314b18f969f05e4cb41436669cb6dcc86ffeb115",
+    "metrics": {
+      "PSNR": 51.57700061798096,
+      "SAM": 1.2895224263820708,
+      "SSIM": 0.9960702657699585,
+      "ERGAS": 2.137929916381836,
+      "RMSE": 0.0026372421998530626
+    }
+  },
+  {
+    "dataset": "Houston",
+    "patch": 1,
+    "rank": 6,
+    "steps": 500,
+    "seed": 42,
+    "pdm_updates": 0,
+    "aesr_updates": 1250,
+    "detail_weight": 0.85,
+    "input_sha256": "7059830dc621c011f62ccedafa2af18019279ef074b5990b87abfa3dea1403c0",
+    "kernel_sha256": "cf00adfd78266e1fb6c06680c5c4caf972bbf243450c8f81f7d8ee84688861e7",
+    "srf_sha256": "62813c059eccb5e88f1551e5aaa1e0069959ce578b546e244bf762a11ebde578",
+    "sampling_alphas_sha256": "b4f13d22913fb86462481987314b18f969f05e4cb41436669cb6dcc86ffeb115",
+    "metrics": {
+      "PSNR": 46.89910888671875,
+      "SAM": 1.5751186756765145,
+      "SSIM": 0.9948027729988098,
+      "ERGAS": 0.9840489625930786,
+      "RMSE": 0.004519023001194
+    }
+  },
+  {
+    "dataset": "Pavia",
+    "patch": 2,
+    "rank": 6,
+    "steps": 500,
+    "seed": 42,
+    "pdm_updates": 0,
+    "aesr_updates": 1250,
+    "detail_weight": 0.85,
+    "input_sha256": "442a0bdbae0cda2135952588491af0bd12abc52c10d66f67aae8a7345d52a479",
+    "kernel_sha256": "a87e70664655b623bc45300caecca1282812c8734909dda399e8e183a921fb8e",
+    "srf_sha256": "f490b4f09c7fedb848c65ae396758f47d978c0c59d640d6ba711e8f6d4886075",
+    "sampling_alphas_sha256": "b4f13d22913fb86462481987314b18f969f05e4cb41436669cb6dcc86ffeb115",
+    "metrics": {
+      "PSNR": 41.53403282165527,
+      "SAM": 2.376052057518186,
+      "SSIM": 0.9897624850273132,
+      "ERGAS": 1.4619007110595703,
+      "RMSE": 0.00838104821741581
+    }
+  }
+]
